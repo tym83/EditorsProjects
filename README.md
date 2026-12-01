@@ -22,3 +22,7 @@ Portfolio: texts, projects, books, reports
 15. [Исследование рынка продактов](https://productsense.io/research22) — зарплаты, навыки, которым уделяли больше всего внимания и т.п. (редактировал список вопросов, проектировал форму опросника с ветвлениями, обрабатывал результаты, писал материал, нашел исполнителей на дашборд и дизайн исследования на принципах информационного партнерства).
 16. [Гайд по созданию дашбордов для бизнеса](https://sense23.com/post/kak-sozdavat-poleznye-dlya-biznesa-dashbordy-algoritm-printsipy-verstki-instrumenty-arhitektura), [гайд по подготовке к глубинным интервью](https://sense23.com/post/gajd-kak-podgotovitsya-k-glubinnym-intervyu-i-provesti-ih-maksimalno-effektivno) (составлял список вопросов, брал интервью, переводил его в текст, редактировал, верстал).
 17. [Курс «Введение в Vim»](https://www.youtube.com/watch?v=jkxLIFVGfd4&list=PL8hRAtHSjAgZv7WFVDvQzzU-WoL-7jZGJ) — продюсер.
+
+## License
+
+Apache License 2.0, see [LICENSE](LICENSE).
